@@ -1,0 +1,180 @@
+{
+  "player": [
+    {
+      "id": "1",
+      "playerName": "Player",
+      "playerHealth": 0,
+      "score": 0,
+      "playerPosition": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 60,
+      "score": 100,
+      "playerPosition": {
+        "x": 8.869999885559082,
+        "y": 1,
+        "z": 8.949999809265137
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 40,
+      "score": 100,
+      "playerPosition": {
+        "x": -2,
+        "y": 1,
+        "z": -0.23000000417232513
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 80,
+      "score": 40,
+      "playerPosition": {
+        "x": -6.28000020980835,
+        "y": 1,
+        "z": 9.970000267028809
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 80,
+      "score": 40,
+      "playerPosition": {
+        "x": -6.28000020980835,
+        "y": 1,
+        "z": 9.970000267028809
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 160,
+      "score": 180,
+      "playerPosition": {
+        "x": -1.5,
+        "y": 1,
+        "z": -2.299999952316284
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 240,
+      "score": 180,
+      "playerPosition": {
+        "x": -6.960000038146973,
+        "y": 1,
+        "z": -3.0999999046325684
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 240,
+      "score": 180,
+      "playerPosition": {
+        "x": -6.960000038146973,
+        "y": -19.612768173217773,
+        "z": -3.0999999046325684
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 20,
+      "score": 20,
+      "playerPosition": {
+        "x": -84.47356414794922,
+        "y": 2,
+        "z": 38.616172790527344
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 0,
+      "score": 0,
+      "playerPosition": {
+        "x": -88,
+        "y": 2,
+        "z": -22.79998207092285
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 40,
+      "score": 40,
+      "playerPosition": {
+        "x": -51.981754302978516,
+        "y": 2,
+        "z": 11.521961212158203
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 80,
+      "score": 80,
+      "playerPosition": {
+        "x": -106.3925552368164,
+        "y": 2,
+        "z": 10.874184608459473
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 40,
+      "score": 40,
+      "playerPosition": {
+        "x": -85.14596557617188,
+        "y": 2,
+        "z": 3.7621288299560547
+      }
+    },
+    {
+      "id": "0",
+      "playerName": "",
+      "playerHealth": 60,
+      "score": 40,
+      "playerPosition": {
+        "x": -110.36067962646484,
+        "y": 2,
+        "z": 36.0395393371582
+      }
+    },
+    {
+      "id": 0,
+      "playerName": "",
+      "playerHealth": 80,
+      "score": 60,
+      "playerPosition": {
+        "x": -59.955772399902344,
+        "y": 2,
+        "z": 5.601454734802246
+      }
+    },
+    {
+      "id": 0,
+      "playerName": "",
+      "playerHealth": 0,
+      "score": 0,
+      "playerPosition": {
+        "x": -109.7657699584961,
+        "y": 2,
+        "z": 29.76565933227539
+      }
+    }
+  ]
+}
